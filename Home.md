@@ -1,0 +1,66 @@
+# Documentação para API
+<p>Documentação da API do Desafio proposto para implementação de um sistema Backend utilizando o padrão restful, linguagem typescript, sequelize como ORM . </p>
+
+## Dependências utilizadas:
+
+<p> Nesta seção serão abordadas as dependências utilizadas para a construção do código fonte.</p>
+
+### Dependências typescript:
+
+|Dependência  |Versão     |
+|:------------|:----------|
+|@types/node  |17.0.8     |
+|@types/validator|13.7.1  |
+|@types/express|2.0.15    |
+|typescript   |4.5.4      |
+|express      | 4.17.2    |
+|sequelize    | 6.12.5    |
+|sequelize-cli| 6.3.0     |
+|mysql2       |2.3.3      |
+
+### Dependências javascript:
+
+|Dependência  |Versão     |
+|:------------|:----------|
+|express      | 4.17.2    |
+|sequelize    | 6.12.5    |
+|sequelize-cli| 6.3.0     |
+|mysql2       |2.3.3      |
+|nodemon      |2.0.15     |
+
+##Executando o código
+###Typescript
+<p>Para executar o código utilizado typescript deve-se executar os seguintes comandos:</p>
+ D:/Vaga_backend/backend_typescript> tsc
+<br/>
+<p>Após a execução deste comando será gerado uma diretório "./dist", que contém os arquivos .js que foram transpilados.<br/>
+Para executar a API basta executar o arquivo "server.js" utilizando o comando:
+</p>
+ D:/Vaga_backend/backend_typescript> node dist/server.js
+###Javascript
+<p>Para executar o código utilizado Javascript deve-se executar os seguintes comandos:</p>
+ D:/Vaga_backend/backend_typescript> npm start
+
+##Urls:
+
+|methods|urls|Descrição|
+|:------|:---|:--------|
+|get    |/users| retorna todos os usuários|
+|get    |/users/:id| retorna o usuário referente ao valor do id|
+|post   |/users| cadastra um novo usuário|
+|put    |/users/:id| altera o usuário referente ao id|
+|delete |/users/:id| deleta o usuário referente ao id|
+|get    |/roles| retorna todos os roles|
+|get    |/roles/:id| retorna a role referente ao valor do id|
+|post   |/roles| cadastra uma nova role|
+|put    |/roles/:id| altera a role referente ao id|
+|delete |/roles/:id| deleta a role referente ao id|
+
+## JSON
+<p> nesta seção serão descritos os dados JSON utilizados para a comunicação com a API.</p>
+### Roles
+```javascript
+        {"name": "Role T1 versao4",
+        "description": "descrição para Role 1",
+        "status": "Active"}
+```
