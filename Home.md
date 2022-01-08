@@ -36,7 +36,9 @@
 <p>Após a execução deste comando será gerado uma diretório "./dist", que contém os arquivos .js que foram transpilados.<br/>
 Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 </p>
- D:/Vaga_backend/backend_typescript> node dist/server.js
+[!Note]
+>
+>D:/Vaga_backend/backend_typescript> node dist/server.js
 ###Javascript
 <p>Para executar o código utilizado Javascript deve-se executar os seguintes comandos:</p>
  D:/Vaga_backend/backend_typescript> npm start
@@ -58,9 +60,12 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 
 ## JSON
 <p> nesta seção serão descritos os dados JSON utilizados para a comunicação com a API.</p>
+
 ### Roles
-```javascript
-        {"name": "Role T1 versao4",
+```JS
+        {
+        "name": "Role T1 versao4",
         "description": "descrição para Role 1",
-        "status": "Active"}
+        "status": "Active"
+        }
 ```
