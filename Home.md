@@ -31,17 +31,24 @@
 ##Executando o código
 ###Typescript
 <p>Para executar o código utilizado typescript deve-se executar os seguintes comandos:</p>
- D:/Vaga_backend/backend_typescript> tsc
-<br/><br/>
+
+```console 
+D:/Vaga_backend/backend_typescript> tsc
+```
+
 <p>Após a execução deste comando será gerado uma diretório "./dist", que contém os arquivos .js que foram transpilados.<br/>
 Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 </p>
->D:/Vaga_backend/backend_typescript> node dist/server.js
-<br/><br/>
+
+``` console
+D:/Vaga_backend/backend_typescript> node dist/server.js
+```
 ###Javascript
 <p>Para executar o código utilizado Javascript deve-se executar os seguintes comandos:</p>
- D:/Vaga_backend/backend_typescript> npm start
-<br/><br/>
+ 
+```console
+D:/Vaga_backend/backend_typescript> npm start
+```
 ##Urls:
 
 |methods|urls|Descrição|
@@ -62,6 +69,7 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 
 ### Roles
 <p> Para a criação e alteração de uma role, basta seguir o exemplo abaixo:</p>
+
 ```JS
         {
         "name": "Role T1 versao4",
@@ -69,7 +77,9 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
         "status": "Active"
         }
 ```
+
 <p>Uma busca por roles retorna as seguintes informações: </p>
+
 ```JS
         {
         "id":1,
@@ -81,8 +91,10 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
         }
 ```
 
-###Users
+### Users
+
 <p> Para a criação e alteração de um usuário, basta seguir o exemplo abaixo:</p>
+
  ```JS
        {
         "name": "user",
@@ -93,6 +105,7 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
        }
 ```
 <p>Quando realizado uma busca por um usuário será retornado suas informações bem como a role em que ele participa, como no exemplo abaixo:</p>
+
 ```JS
         {
         "id":1,
