@@ -32,17 +32,16 @@
 ###Typescript
 <p>Para executar o código utilizado typescript deve-se executar os seguintes comandos:</p>
  D:/Vaga_backend/backend_typescript> tsc
-<br/>
+<br/><br/>
 <p>Após a execução deste comando será gerado uma diretório "./dist", que contém os arquivos .js que foram transpilados.<br/>
 Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 </p>
-[!Note]
->
 >D:/Vaga_backend/backend_typescript> node dist/server.js
+<br/><br/>
 ###Javascript
 <p>Para executar o código utilizado Javascript deve-se executar os seguintes comandos:</p>
  D:/Vaga_backend/backend_typescript> npm start
-
+<br/><br/>
 ##Urls:
 
 |methods|urls|Descrição|
@@ -59,13 +58,60 @@ Para executar a API basta executar o arquivo "server.js" utilizando o comando:
 |delete |/roles/:id| deleta a role referente ao id|
 
 ## JSON
-<p> nesta seção serão descritos os dados JSON utilizados para a comunicação com a API.</p>
+<p> Nesta seção serão descritos os dados JSON utilizados para a comunicação com a API.</p>
 
 ### Roles
+<p> Para a criação e alteração de uma role, basta seguir o exemplo abaixo:</p>
 ```JS
         {
         "name": "Role T1 versao4",
         "description": "descrição para Role 1",
         "status": "Active"
+        }
+```
+<p>Uma busca por roles retorna as seguintes informações: </p>
+```JS
+        {
+        "id":1,
+        "name": "Role T1 versao4",
+        "description": "descrição para Role 1",
+        "status": "Active",
+        "created_at": "2021-05-21T20:03:37.000Z",
+        "updated_at": "2021-05-21T20:03:37.000Z"
+        }
+```
+
+###Users
+<p> Para a criação e alteração de um usuário, basta seguir o exemplo abaixo:</p>
+ ```JS
+       {
+        "name": "user",
+        "lastName": "lastName"
+        "email":"user@lastName.com",
+        "userName":"lastName",
+        "roleId": "1",
+       }
+```
+<p>Quando realizado uma busca por um usuário será retornado suas informações bem como a role em que ele participa, como no exemplo abaixo:</p>
+```JS
+        {
+        "id":1,
+        "name": "user",
+        "lastName": "lastName"
+        "email":"user@lastName.com",
+        "userName":"lastName",
+        "created_at": "2021-05-21T20:03:37.000Z",
+        "updated_at": "2021-05-21T20:03:37.000Z"
+        "roleId": "1",
+        "Roles":[
+                 {
+                  "id":1,
+                  "name": "Role T1 versao4",
+                  "description": "descrição para Role 1",
+                  "status": "Active",
+                  "created_at": "2021-05-21T20:03:37.000Z",
+                  "updated_at": "2021-05-21T20:03:37.000Z"
+                 }         
+                ]
         }
 ```
