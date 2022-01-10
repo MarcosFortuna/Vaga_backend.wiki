@@ -128,3 +128,40 @@ D:/Vaga_backend/backend_typescript> npm start
                 ]
         }
 ```
+
+## Mensagens de erro
+
+### GET
+<p> Em uma requisição GET serão enviadas duas mensagens de erro representadas a baixo:
+</p>
+
+* 500: caso ocorra um erro do lado do servidor;
+* JSON: informando que não foi encontrado um ou mais elementos no banco de dados, como no exemplo a baixo:
+
+```JS
+ { "error": "Not Fond"}
+```
+### UPDATE
+<p> Em uma requisição UPDATE serão enviadas duas mensagens de erro representadas a baixo:
+</p>
+
+* 500: caso ocorra um erro do lado do servidor;
+* JSON: informando que existe algum valor inválido, como no exemplo a baixo:
+
+```JS
+ { "error": "Entrada inválida"}
+```
+### POST
+<p> Em uma requisição POST serão enviadas duas mensagens de erro representadas a baixo:
+</p>
+
+* 500: caso ocorra um erro do lado do servidor;
+* JSON: informando que existe algum valor inválido, como no exemplo a baixo:
+
+```JS
+ { "error": "Entrada inválida"}
+```
+### DELETE
+<p> Em uma requisição DELETE será enviada uma mensagem de erro informando um status 500.
+</p>
+
